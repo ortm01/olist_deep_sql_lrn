@@ -4,3 +4,4 @@
 url kaggle dataset -> https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 21.12 - settings
 21.12 (ночь) - create table для всех 9 таблиц
+22.12 - просмотр данных и начальная работа над ними, а точнее сверка какие таблицы с кем соеденнины и в целом поиск аномалий -> cte, group by, order by, агрегатные функции, joins
