@@ -5,3 +5,4 @@ url kaggle dataset -> https://www.kaggle.com/datasets/olistbr/brazilian-ecommerc
 21.12 - settings
 21.12 (ночь) - create table для всех 9 таблиц
 22.12 - просмотр данных и начальная работа над ними, а точнее сверка какие таблицы с кем соеденнины и в целом поиск аномалий -> cte, group by, order by, агрегатные функции, joins
+26.12 - были повторены (Оконные функции: ROW_NUMBER, RANK, LAG, LEAD, накопленный итог, скользящее среднее, Даты: DATE_TRUNC, EXTRACT , Условная агрегация (pivot через sum(case)))
